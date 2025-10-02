@@ -1,0 +1,359 @@
+{
+  "avg_waiting_time": 80.15730337078652,
+  "throughput": 0.0,
+  "total_vehicles": 89,
+  "emergency_vehicles": 25,
+  "regular_vehicles": 64,
+  "queue_lengths": {
+    "v1_1_rev_1": 0,
+    "v0_1_2": 0,
+    "h1_0_1": 0,
+    "v0_1_1": 0,
+    "h1_1_rev_2": 4,
+    ":n1_1_w1_0": 0,
+    "v1_1_rev_2": 0,
+    ":n1_1_w0_0": 0,
+    "h1_0_2": 0,
+    ":n1_1_w3_0": 0,
+    "h1_1_rev_1": 3,
+    ":n1_1_w2_0": 0,
+    "h1_2_rev_1": 0,
+    "v0_2_2": 0,
+    "v0_2_1": 0,
+    ":n1_2_w2_0": 0,
+    "v1_2_rev_1": 1,
+    ":n1_2_w0_0": 0,
+    "v1_2_rev_2": 2,
+    "h1_1_1": 1,
+    "h1_1_2": 2,
+    "h1_2_rev_2": 2,
+    ":n1_2_w1_0": 0,
+    ":n1_2_w3_0": 0,
+    "h2_1_rev_1": 0,
+    "h2_1_rev_2": 0,
+    "h2_0_1": 0,
+    ":n2_1_w0_0": 0,
+    "h2_0_2": 0,
+    ":n2_1_w2_0": 0,
+    "v2_1_rev_2": 5,
+    ":n2_1_w3_0": 0,
+    "v2_1_rev_1": 1,
+    ":n2_1_w1_0": 0,
+    "v1_1_2": 2,
+    "v1_1_1": 1,
+    ":n2_2_w0_0": 0,
+    ":n2_2_w2_0": 0,
+    "v1_2_2": 0,
+    "h2_2_rev_2": 0,
+    ":n2_2_w1_0": 0,
+    "h2_2_rev_1": 1,
+    "v2_2_rev_1": 1,
+    ":n2_2_w3_0": 0,
+    "h2_1_1": 0,
+    "v2_2_rev_2": 0,
+    "v1_2_1": 1,
+    "h2_1_2": 0
+  },
+  "emergency_vehicle_list": [
+    {
+      "vehicle_id": "dyn_veh_102",
+      "vehicle_type": "police",
+      "current_lane": "v0_0_1",
+      "position": [
+        4.8,
+        230.5982029570176
+      ],
+      "speed": 0.0,
+      "waiting_time": 101.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_106",
+      "vehicle_type": "ambulance",
+      "current_lane": "v1_3_1",
+      "position": [
+        754.8,
+        480.5982850467608
+      ],
+      "speed": 0.0,
+      "waiting_time": 30.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_107",
+      "vehicle_type": "ambulance",
+      "current_lane": "v0_3_1",
+      "position": [
+        754.8,
+        239.5990480299004
+      ],
+      "speed": 0.0,
+      "waiting_time": 168.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_114",
+      "vehicle_type": "firetruck",
+      "current_lane": ":n0_0_0_0",
+      "position": [
+        -3.3444294656757787,
+        1.5765382180502867
+      ],
+      "speed": 16.440426746471164,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_115",
+      "vehicle_type": "ambulance",
+      "current_lane": "v0_3_1",
+      "position": [
+        754.8,
+        230.59795076512802
+      ],
+      "speed": 0.0,
+      "waiting_time": 167.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_122",
+      "vehicle_type": "firetruck",
+      "current_lane": "v1_1_1",
+      "position": [
+        254.8,
+        484.9991311460042
+      ],
+      "speed": 0.0,
+      "waiting_time": 260.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_123",
+      "vehicle_type": "ambulance",
+      "current_lane": "v1_3_1",
+      "position": [
+        754.8,
+        489.59930910370025
+      ],
+      "speed": 0.0,
+      "waiting_time": 275.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_127",
+      "vehicle_type": "ambulance",
+      "current_lane": "h1_1_rev_1",
+      "position": [
+        265.0008360472142,
+        254.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 131.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_142",
+      "vehicle_type": "ambulance",
+      "current_lane": "h0_1_1",
+      "position": [
+        489.59927858655203,
+        -4.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 173.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_150",
+      "vehicle_type": "firetruck",
+      "current_lane": "v1_2_1",
+      "position": [
+        504.8,
+        484.999130474245
+      ],
+      "speed": 0.0,
+      "waiting_time": 100.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_157",
+      "vehicle_type": "police",
+      "current_lane": "h2_0_rev_1",
+      "position": [
+        10.400911679642263,
+        504.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 106.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_161",
+      "vehicle_type": "ambulance",
+      "current_lane": "h2_2_rev_1",
+      "position": [
+        515.0009008571169,
+        504.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 71.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_162",
+      "vehicle_type": "police",
+      "current_lane": "h2_0_1",
+      "position": [
+        230.39122778811102,
+        495.2
+      ],
+      "speed": 2.2733581656775215,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_180",
+      "vehicle_type": "police",
+      "current_lane": "v2_2_1",
+      "position": [
+        504.8,
+        698.8183947053228
+      ],
+      "speed": 0.48795267777993123,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_181",
+      "vehicle_type": "firetruck",
+      "current_lane": "v0_0_rev_1",
+      "position": [
+        -4.8,
+        107.35616750410327
+      ],
+      "speed": 13.694444963190563,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_21",
+      "vehicle_type": "police",
+      "current_lane": "v0_0_rev_2",
+      "position": [
+        -1.6,
+        142.11164388319062
+      ],
+      "speed": 14.97283733382437,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_48",
+      "vehicle_type": "firetruck",
+      "current_lane": "h2_0_rev_2",
+      "position": [
+        31.29330998857577,
+        501.6
+      ],
+      "speed": 8.580738696768314,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_49",
+      "vehicle_type": "ambulance",
+      "current_lane": "h0_0_1",
+      "position": [
+        230.5981240861854,
+        -4.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 193.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_56",
+      "vehicle_type": "ambulance",
+      "current_lane": "v1_2_rev_2",
+      "position": [
+        498.4,
+        265.00085461601714
+      ],
+      "speed": 0.0,
+      "waiting_time": 237.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_73",
+      "vehicle_type": "ambulance",
+      "current_lane": "v1_1_rev_1",
+      "position": [
+        245.2,
+        398.29509970395355
+      ],
+      "speed": 17.951042506252897,
+      "waiting_time": 0.0,
+      "has_priority": true
+    },
+    {
+      "vehicle_id": "dyn_veh_75",
+      "vehicle_type": "ambulance",
+      "current_lane": "v0_0_1",
+      "position": [
+        4.8,
+        239.5992739457553
+      ],
+      "speed": 0.0,
+      "waiting_time": 174.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_78",
+      "vehicle_type": "firetruck",
+      "current_lane": "h1_1_rev_1",
+      "position": [
+        309.2821554772944,
+        254.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 128.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_87",
+      "vehicle_type": "ambulance",
+      "current_lane": "v0_2_rev_1",
+      "position": [
+        495.2,
+        10.400977618483267
+      ],
+      "speed": 0.0,
+      "waiting_time": 273.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_90",
+      "vehicle_type": "firetruck",
+      "current_lane": "v2_2_1",
+      "position": [
+        504.8,
+        739.5991305255848
+      ],
+      "speed": 0.0,
+      "waiting_time": 99.0,
+      "has_priority": false
+    },
+    {
+      "vehicle_id": "dyn_veh_98",
+      "vehicle_type": "ambulance",
+      "current_lane": "h0_0_1",
+      "position": [
+        239.59915007164562,
+        -4.8
+      ],
+      "speed": 0.0,
+      "waiting_time": 194.0,
+      "has_priority": false
+    }
+  ]
+}

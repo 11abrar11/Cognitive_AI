@@ -1,0 +1,130 @@
+***Starting server on port 50733 ***
+Loading net-file from 'network/grid.net.xml' ... done (17ms).
+Loading additional-files from 'network/vtypes.add.xml' ... done (1ms).
+Loading additional-files from 'network/buildings.poly.xml' ... done (0ms).
+Loading additional-files from 'network/pois.add.xml' ... done (1ms).
+Loading done.
+Simulation started with time: 0.00
+Error: Could not load 'network/tree.png'.
+Loading failed!
+Warning: Route file should be sorted by departure time, ignoring 'veh_9'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_11'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_12'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_14'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_15'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_17'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_19'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_20'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_21'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_22'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_23'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_26'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_28'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_33'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_34'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_35'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_36'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_37'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_38'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_39'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_42'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_43'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_44'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_45'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_46'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_48'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_49'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_50'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_51'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_54'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_55'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_58'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_59'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_61'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_62'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_63'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_64'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_65'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_66'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_67'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_68'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_70'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_71'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_72'!
+Warning: Vehicle 'dyn_veh_15' performs emergency braking with decel=-9.00 wished=4.50 severity=1.00, time=121.00.
+Warning: Vehicle 'dyn_veh_15' performs emergency stop at the end of lane 'h2_0_1' because of a red traffic light (decel=-9.67, offset=0.19), time=121.00.
+Warning: Route file should be sorted by departure time, ignoring 'veh_74'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_75'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_76'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_80'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_81'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_82'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_83'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_84'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_85'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_86'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_88'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_89'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_90'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_91'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_93'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_94'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_95'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_96'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_97'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_98'!
+Warning: Route file should be sorted by departure time, ignoring 'veh_99'!
+Warning: Teleporting vehicle 'dyn_veh_0'; waited too long (wrong lane), lane='v2_2_1', time=351.00.
+Warning: Vehicle 'dyn_veh_0' ends teleporting on edge 'v2_2_rev', time=351.00.
+Warning: Teleporting vehicle 'dyn_veh_13'; waited too long (wrong lane), lane='h1_1_rev_1', time=394.00.
+Warning: Vehicle 'dyn_veh_13' ends teleporting on edge 'v0_1_rev', time=394.00.
+Warning: Teleporting vehicle 'veh_1'; waited too long (yield), lane='v1_1_rev_1', time=412.00.
+Warning: Vehicle 'veh_1' ends teleporting on edge 'h1_0_rev', time=412.00.
+Warning: Teleporting vehicle 'dyn_veh_21'; waited too long (wrong lane), lane='h1_0_1', time=434.00.
+Warning: Vehicle 'dyn_veh_21' ends teleporting on edge 'v1_1', time=434.00.
+Warning: Teleporting vehicle 'dyn_veh_33'; waited too long (wrong lane), lane='v2_2_rev_1', time=495.00.
+Warning: Vehicle 'dyn_veh_33' ends teleporting on edge 'h2_2', time=495.00.
+Warning: Teleporting vehicle 'dyn_veh_30'; waited too long (wrong lane), lane='v1_0_1', time=568.00.
+Warning: Vehicle 'dyn_veh_30' ends teleporting on edge 'v1_0_rev', time=568.00.
+Warning: Teleporting vehicle 'dyn_veh_49'; waited too long (wrong lane), lane='v0_0_1', time=588.00.
+Warning: Vehicle 'dyn_veh_49' ends teleporting on edge 'v0_0_rev', time=588.00.
+Warning: Teleporting vehicle 'dyn_veh_53'; waited too long (yield), lane='v0_2_1', time=591.00.
+Warning: Vehicle 'dyn_veh_53' ends teleporting on edge 'h1_2', time=591.00.
+Warning: Teleporting vehicle 'dyn_veh_56'; waited too long (wrong lane), lane='h1_1_1', time=611.00.
+Warning: Vehicle 'dyn_veh_56' ends teleporting on edge 'v1_2', time=611.00.
+Warning: Vehicle 'dyn_veh_35' performs emergency braking with decel=-7.00 wished=3.50 severity=1.00, time=628.00.
+Warning: Teleporting vehicle 'dyn_veh_75'; waited too long (wrong lane), lane='h0_0_1', time=707.00.
+Warning: Vehicle 'dyn_veh_75' ends teleporting on edge 'h0_0_rev', time=707.00.
+Warning: Teleporting vehicle 'dyn_veh_78'; waited too long (wrong lane), lane='v0_3_1', time=732.00.
+Warning: Vehicle 'dyn_veh_78' ends teleporting on edge 'h1_2_rev', time=732.00.
+Warning: Teleporting vehicle 'dyn_veh_73'; waited too long (wrong lane), lane='v2_0_rev_1', time=740.00.
+Warning: Vehicle 'dyn_veh_73' ends teleporting on edge 'h2_0', time=740.00.
+Warning: Teleporting vehicle 'dyn_veh_21'; waited too long (wrong lane), lane='v1_1_rev_2', time=776.00.
+Warning: Vehicle 'dyn_veh_21' ends teleporting on edge 'h1_0_rev', time=776.00.
+Warning: Teleporting vehicle 'dyn_veh_90'; waited too long (wrong lane), lane='h2_2_1', time=786.00.
+Warning: Vehicle 'dyn_veh_90' ends teleporting on edge 'h2_2_rev', time=786.00.
+Warning: Teleporting vehicle 'dyn_veh_106'; waited too long (wrong lane), lane='v1_3_rev_1', time=861.00.
+Warning: Vehicle 'dyn_veh_106' ends teleporting on edge 'v1_3', time=861.00.
+Warning: Teleporting vehicle 'dyn_veh_103'; waited too long (yield), lane='v2_1_rev_2', time=882.00.
+Warning: Vehicle 'dyn_veh_103' ends teleporting on edge 'v1_1_rev', time=882.00.
+Warning: Teleporting vehicle 'dyn_veh_114'; waited too long (wrong lane), lane='h1_0_rev_1', time=906.00.
+Warning: Teleporting vehicle 'dyn_veh_48'; waited too long (wrong lane), lane='h2_0_1', time=906.00.
+Warning: Vehicle 'dyn_veh_48' ends teleporting on edge 'h2_0_rev', time=906.00.
+Warning: Vehicle 'dyn_veh_114' ends teleporting on edge 'v0_0_rev', time=906.00.
+Error: tcpip::Socket::recvAndCheck @ recv: Connection reset by peer
+Quitting (on error).
+Simulation ended at time: 928.00
+Performance: 
+ Duration: 81.87s
+ TraCI-Duration: 18.15s
+ Real time factor: 11.3353
+ UPS: 674.060683
+Vehicles: 
+ Inserted: 220
+ Running: 91
+ Waiting: 0
+Teleports: 18 (Yield: 3, Wrong Lane: 15)
+Emergency Stops: 1
+
+DijkstraRouter answered 23 queries and explored 20.65 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.04ms on average).
